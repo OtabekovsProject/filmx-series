@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-02T04:29:58.004Z",
+  "timestamp": "2027-01-02T12:54:25.735Z",
   "durationSeconds": 36,
   "mode": "standard",
   "scannedPages": 161,
-  "discoveredLinks": 951,
-  "skippedExisting": 502,
+  "discoveredLinks": 955,
+  "skippedExisting": 506,
   "candidatesFound": 449,
   "newMoviesAdded": 0,
   "newSeriesAdded": 0,
